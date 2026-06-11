@@ -1,0 +1,11 @@
+build/
+obj_dir/
+__pycache__/
+*.pyc
+*.vcd
+*.fst
+*.jou
+*.log
+*.str
+*.wdb
+vivado/rv32i_pipeline/
